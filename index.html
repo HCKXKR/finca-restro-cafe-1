@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finca Restro-Cafe | Cinematic Luxury Dining in Vadodara</title>
+    <meta name="description" content="A luxury dining escape hidden inside nature. Experience world-class Italian cuisine, mocktails, and live ambience at Finca Restro-Cafe, Sevasi, Vadodara.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- External Libraries -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.32/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+    <!-- Custom Glow Cursor -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo">FINCA</div>
+        <div class="preloader-progress"></div>
+    </div>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919081111402" class="floating-whatsapp" target="_blank">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">FINCA</div>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">Story</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#reservation" class="magnetic-btn btn-primary">Reserve Table</a>
+            </div>
+            <button class="mobile-menu-btn"><i data-lucide="menu"></i></button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="hero" id="home">
+            <div id="canvas-container"></div>
+            <div class="hero-bg-video">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=2000" alt="Cinematic Ambience" class="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title reveal-text">
+                    <span>Where Food Meets</span><br>
+                    <span class="gold-text italic">Experience.</span>
+                </h1>
+                <p class="hero-subtitle reveal-text delay-1">Luxury dining, unforgettable ambience, and flavors crafted for every celebration in Sevasi.</p>
+                <div class="hero-cta reveal-text delay-2">
+                    <a href="#reservation" class="magnetic-btn btn-primary lg">Reserve Table</a>
+                    <a href="#menu" class="magnetic-btn btn-outline lg">Explore Menu</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- 2. About Section -->
+        <section class="about" id="about">
+            <div class="container split-layout">
+                <div class="about-text">
+                    <h2 class="section-heading">A Hidden Luxury Escape</h2>
+                    <p class="section-body">Nestled inside a canopy of lush greenery, Finca Restro-Cafe is designed to stimulate your senses. With soft golden lights, live music vibes, and a soothing atmosphere, we offer a world-class dining experience for families, friends, and romantic evenings.</p>
+                    <div class="stats-container">
+                        <div class="stat-box">
+                            <h3 class="counter" data-target="1790">0</h3><span>+</span>
+                            <p>Happy Reviews</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="counter float-num" data-target="4.2">0.0</h3><span>★</span>
+                            <p>Google Rating</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="counter" data-target="10">0</h3><span>K+</span>
+                            <p>Guests Served</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-images">
+                    <div class="img-wrapper main-img parallax-img">
+                        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80" alt="Ambience">
+                    </div>
+                    <div class="badge floating">
+                        <span>Most Loved Cafe in Vadodara</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Signature Dishes -->
+        <section class="menu-showcase" id="menu">
+            <div class="container">
+                <h2 class="section-heading text-center">Culinary Masterpieces</h2>
+                <p class="section-body text-center mb-5">Interactive 3D-inspired showcase of our signature flavors.</p>
+            </div>
+            <!-- Horizontal Scroll Container -->
+            <div class="menu-carousel-wrapper">
+                <div class="menu-carousel">
+                    <!-- Cards -->
+                    <div class="menu-card 3d-hover">
+                        <div class="card-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1592494804071-faea15d93a8a?auto=format&fit=crop&w=600&q=80" alt="Chicago Deep Dish Pizza" class="food-img">
+                        <div class="card-content">
+                            <h3>Chicago Deep Dish Pizza</h3>
+                            <p>Triple-cheese molten pull & slow-baked dough.</p>
+                            <span class="price">₹549</span>
+                            <a href="#reservation" class="btn-sm">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="menu-card 3d-hover">
+                        <div class="card-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=600&q=80" alt="Blueberry Cheesecake" class="food-img">
+                        <div class="card-content">
+                            <h3>Blueberry Cheesecake</h3>
+                            <p>Velvet mascarpone with wild blueberry compote.</p>
+                            <span class="price">₹329</span>
+                            <a href="#reservation" class="btn-sm">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="menu-card 3d-hover">
+                        <div class="card-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1592861956120-e524fc739696?auto=format&fit=crop&w=600&q=80" alt="Classic Lasagna" class="food-img">
+                        <div class="card-content">
+                            <h3>Classic Lasagna</h3>
+                            <p>Layered béchamel & slow-cooked aged parmesan.</p>
+                            <span class="price">₹469</span>
+                            <a href="#reservation" class="btn-sm">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="menu-card 3d-hover">
+                        <div class="card-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1726835498689-b4f6dbcdbdfb?auto=format&fit=crop&w=600&q=80" alt="Tawa Mehfil" class="food-img">
+                        <div class="card-content">
+                            <h3>Veg Firangi Tawa Mehfil</h3>
+                            <p>Smoky tawa-grilled vegetables with regal glaze.</p>
+                            <span class="price">₹399</span>
+                            <a href="#reservation" class="btn-sm">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="menu-card 3d-hover">
+                        <div class="card-glow"></div>
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Mocktail" class="food-img">
+                        <div class="card-content">
+                            <h3>Finca Special Mocktail</h3>
+                            <p>Citrus, basil, and a whisper of vanilla.</p>
+                            <span class="price">₹249</span>
+                            <a href="#reservation" class="btn-sm">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Experience Section -->
+        <section class="experience" id="experience">
+            <div class="container">
+                <h2 class="section-heading">Curated Experiences</h2>
+                <div class="exp-grid">
+                    <div class="exp-card">
+                        <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=800&q=80" alt="Candle Light">
+                        <div class="exp-overlay">
+                            <h3>Candle Light Dinner</h3>
+                            <p>Romantic evenings under soft golden lights.</p>
+                        </div>
+                    </div>
+                    <div class="exp-card">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Birthday">
+                        <div class="exp-overlay">
+                            <h3>Birthday Celebrations</h3>
+                            <p>Make your special day visually unforgettable.</p>
+                        </div>
+                    </div>
+                    <div class="exp-card">
+                        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Live Music">
+                        <div class="exp-overlay">
+                            <h3>Live Music Nights</h3>
+                            <p>Acoustic melodies that soothe the soul.</p>
+                        </div>
+                    </div>
+                    <div class="exp-card">
+                        <img src="https://images.unsplash.com/photo-1566579090262-51cde5ebe92e?auto=format&fit=crop&w=800&q=80" alt="Kids Area">
+                        <div class="exp-overlay">
+                            <h3>Kids Play Area</h3>
+                            <p>A safe, joyful space for family dining.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-heading text-center">Words From Our Guests</h2>
+                <div class="marquee-container">
+                    <div class="marquee">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"The Chicago Deep Dish pizza was mind-blowing! The ambience feels like a premium luxury resort."</p>
+                            <h4>- Rahul M.</h4>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"Perfect place for a romantic candle light dinner. The forest green aesthetic is so calming."</p>
+                            <h4>- Priya S.</h4>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"Loved the kids play area. Finally a luxury cafe where my family can relax completely!"</p>
+                            <h4>- Amit K.</h4>
+                        </div>
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"Best mocktails in Vadodara. The Go Go Punch is highly recommended. Great service."</p>
+                            <h4>- Neha V.</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Reservation -->
+        <section class="reservation" id="reservation">
+            <div class="container split-layout">
+                <div class="res-image parallax-img">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Reserve Table">
+                    <div class="fomo-badge floating">🔥 12 Tables Booked Today</div>
+                </div>
+                <div class="res-form-container glass-panel">
+                    <h2 class="section-heading">Reserve Your Experience</h2>
+                    <form class="res-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="number" placeholder="Guests" min="1" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="" disabled selected>Special Occasion (Optional)</option>
+                                <option value="birthday">Birthday</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="romantic">Romantic Dinner</option>
+                                <option value="family">Family Get-together</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="magnetic-btn btn-primary w-100 glow-btn">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Location & Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h2 class="logo large">FINCA</h2>
+                        <p>Where Food Meets Experience.</p>
+                        <div class="socials">
+                            <a href="#" class="magnetic-btn"><i data-lucide="instagram"></i></a>
+                            <a href="#" class="magnetic-btn"><i data-lucide="facebook"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <p>+91 90811 11402</p>
+                        <p>fincaresto@gmail.com</p>
+                        <h4 class="mt-4">Hours</h4>
+                        <p>Daily: 11:00 AM — 11:30 PM</p>
+                    </div>
+                    <div class="footer-location">
+                        <h4>Find Us</h4>
+                        <p>Plot no-14, Opp. Vadodara Cricket Academy,<br>B/h Priya Cinema, Sevasi,<br>Vadodara, Gujarat 391101</p>
+                        <a href="https://maps.google.com" target="_blank" class="btn-outline btn-sm mt-3">Get Directions</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Finca Restro-Cafe. All rights reserved.</p>
+                </div>
+            </div>
+            <!-- Animated Gradient Light at bottom -->
+            <div class="footer-glow"></div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
